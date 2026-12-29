@@ -4,10 +4,11 @@ body{margin:0;background:var(--noche);color:var(--crema);font:18px/1.6 ui-rounde
 main,header,footer{max-width:42rem;margin:auto;padding:1.25rem}
 header{text-align:center;padding-top:2.5rem}
 header img{width:128px;height:128px;border-radius:28px}
+header .logo{margin:0 0 1rem}
+header .logo img{width:min(25rem,88%);height:auto;border-radius:0}
 nav a{display:inline-block;margin:.25rem;padding:.5rem 1rem;border-radius:12px;background:var(--panel);text-decoration:none}
 a{color:var(--miel)}
 h1{font-size:1.8rem;margin:.6rem 0}
 h2{font-size:1.25rem;margin-top:2rem;color:var(--miel)}
 img.ancha{width:100%;height:auto;border-radius:16px}
-.pendiente{background:var(--miel);color:var(--noche);padding:0 .4rem;border-radius:6px}
 footer{font-size:.9rem;opacity:.75;text-align:center}
